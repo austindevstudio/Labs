@@ -1,80 +1,94 @@
+# 🌟 AWS EC2 — Windows Instance Lab 🌟
 
-# AWS S3, Bash, and AWS CLI Lab
+**Author:** User  
+**Date:** October 7, 2025
 
-## Overview
+---
 
-This project demonstrates the use of AWS S3, Bash scripting, and the AWS CLI to automate file uploads, check S3 bucket configurations, and generate reports. It is designed as a hands-on lab to showcase practical skills with these technologies.
+## 🎯 Objective
+Spin up a Windows virtual machine (EC2 instance) in AWS and connect via Remote Desktop (RDP) for hands-on practice.
 
-## Features
+## 🛠 Prerequisites
+- AWS account with EC2 & key pair permissions
+- Basic knowledge of AWS Management Console
+- Windows-capable machine with RDP client installed or ready to download
 
-- Automates the upload of files from a local directory to an S3 bucket.
-- Checks if the S3 bucket is public or private.
-- Generates a detailed report of uploaded files, including their sizes.
-- Verifies that uploaded files exist in the S3 bucket.
+---
 
-## Prerequisites
+## 🚀 Lab Steps (Step-by-Step)
 
-Before starting, ensure you have the following:
+### 1️⃣ Launch an EC2 Instance
+- Open **AWS Management Console** → **EC2**
+- Click **Launch instance**
+- Add a **Name tag**: `WindowsLab-01`
 
-1. **AWS CLI** installed and configured with your credentials and region.
-2. An **S3 bucket** created or the ability to create one.
-3. **Bash shell** available (Linux, macOS, or WSL on Windows).
-4. Basic knowledge of Bash scripting and AWS services.
+### 2️⃣ Choose an AMI
+- Select a Windows Server AMI:
+  - `Microsoft Windows Server 2019 Base`
+  - `Microsoft Windows Server 2022 Base`
 
-## Usage
+### 3️⃣ Choose an Instance Type
+- Pick instance type based on lab needs (e.g., `t2.micro` for free-tier)
 
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/your-username/aws-s3-bash-lab.git
-   cd aws-s3-bash-lab
-   ```
+### 4️⃣ Configure Key Pair 🔑
+- Select existing key pair or create a new one
+- Download & safely store `.pem` file
 
-2. **Set up the environment**:
-   - Create a local directory called `files-to-backup` and add sample files:
-     ```bash
-     mkdir files-to-backup
-     echo "Sample content for File 1" > files-to-backup/file1.txt
-     echo "Sample content for File 2" > files-to-backup/file2.txt
-     ```
+### 5️⃣ Launch the Instance 🚀
+- Click **Launch instance**
+- Wait for initialization
 
-3. **Update the script**:
-   - Open `s3_backup.sh` and modify the `BUCKET_NAME` variable to match your S3 bucket name.
+### 6️⃣ Access Instance Details
+- Click the **Instance ID**
+- Confirm **Status Checks** show 2/2 passed
 
-4. **Make the script executable**:
-   ```bash
-   chmod +x s3_backup.sh
-   ```
+### 7️⃣ Connect via RDP 🖥
+- Click **Connect** → **RDP client**
+- Click **Download Remote Desktop File** (`.rdp`)
 
-5. **Run the script**:
-   ```bash
-   ./s3_backup.sh
-   ```
+### 8️⃣ Retrieve Windows Password 🔐
+- Click **Get Windows Password**
+- Upload `.pem` file
+- Click **Decrypt Password**
+- Copy Administrator username & password
 
-6. **Check the output**:
-   - A report will be generated in `upload_report.txt`.
-   - Verify the uploaded files in the S3 bucket using the AWS CLI or AWS Management Console.
+### 9️⃣ Launch Remote Desktop
+- Open downloaded `.rdp` file
+- Paste credentials
+- Confirm connection → Windows desktop loads ✅
 
-## Files
+---
 
-- `s3_backup.sh`: Bash script to automate file uploads, generate reports, and check S3 bucket security.
-- `upload_report.txt`: Report generated after running the script, containing details of uploaded files and S3 bucket status.
+## 💡 Notes & Tips
+- Keep `.pem` key secure 🔑
+- RDP issues?
+  - Ensure public subnet & IPv4 assigned
+  - Security group allows inbound RDP (TCP 3389)
+  - Check firewall or VPN restrictions
+- Wait a few mins if password button is disabled
 
-## Learning Objectives
+## 🛠 Troubleshooting
+- **Initialization stuck:** Refresh & wait; check AWS Health Dashboard
+- **RDP timeout:** Verify security group & IP
+- **Incorrect password:** Re-decrypt with correct `.pem`
 
-- Gain hands-on experience with AWS S3 and the AWS CLI.
-- Understand how to automate tasks using Bash scripting.
-- Learn to verify and validate S3 bucket configurations for security.
+## 🔒 Security Reminder
+- Use ephemeral credentials
+- Consider AWS Systems Manager Session Manager for production access
 
-## Clean-Up
+## 🧹 Clean-up (Recommended)
+- Terminate EC2 instance after lab
+- Delete unused key pairs & security groups
 
-After completing the lab, you can clean up by deleting the files and bucket:
+## ✨ Optional Enhancements
+- Add EC2 console screenshots
+- Include expected outputs & error messages
+- PowerShell commands for advanced tasks
 
-```bash
-aws s3 rm s3://<your-bucket-name> --recursive
-aws s3 rb s3://<your-bucket-name>
-rm -rf files-to-backup upload_report.txt
-```
+## 📝 Lab Reflection
+- **Successes:** Instance launched, RDP connection established
+- **Improvements:** Practice Session Manager & IAM roles for secure connections
 
-## Contributing
+---
 
-If you'd like to contribute to this project, feel free to fork the repository and submit a pull request.
+*End of Lab* ✅
