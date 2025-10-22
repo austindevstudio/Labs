@@ -1,14 +1,6 @@
 # 🌟 AWS EC2 — Windows Instance Lab 🌟
 ## 🎬 Watch Me Build This Lab!
-[(<div>
-    <a href="https://www.loom.com/share/fd3e34db172e4994931d20da01240fa3">
-      <p>AWS Virtual Machine Lab | 8 October 2025 - Watch Video</p>
-    </a>
-    <a href="https://www.loom.com/share/fd3e34db172e4994931d20da01240fa3">
-      <img style="max-width:300px;" src="https://cdn.loom.com/sessions/thumbnails/fd3e34db172e4994931d20da01240fa3-5e4ae23a538d3181-full-play.gif">
-    </a>
-  </div>)]
- <div style="position: relative; padding-bottom: 62.5%; height: 0;"><iframe src="https://www.loom.com/embed/fd3e34db172e4994931d20da01240fa3?sid=967fd70d-275a-4a64-8917-9e602bef819a" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe></div>
+[<div style="position: relative; padding-bottom: 62.5%; height: 0;"><iframe src="https://www.loom.com/embed/fd3e34db172e4994931d20da01240fa3?sid=3f7c3a6d-4cb8-4740-a28d-f7180b14325b" frameborder="0" webkitallowfullscreen mozallowfullscreen allowfullscreen style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"></iframe></div>]
 
 **Author:** User  
 **Date:** October 7, 2025
