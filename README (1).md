@@ -1,7 +1,6 @@
+# 🌟 AWS EC2 — Windows Instance Lab 🌟
 ## 🎬 Watch Me Build This Lab!
 https://www.loom.com/share/fd3e34db172e4994931d20da01240fa3?sid=5be540ed-c41f-4bec-8448-08231e6cccd2
-
-# 🌟 AWS EC2 — Windows Instance Lab 🌟
 
 **Author:** User  
 **Date:** October 7, 2025
